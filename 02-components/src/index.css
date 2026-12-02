@@ -1,0 +1,47 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: 'helvetica';
+}
+
+body,html{
+  height: 100vh;
+  width: 100%;
+  
+}
+
+.card{
+  background-color: pink;
+  border-radius: 10px;
+  margin:20px;
+  padding:20px;
+
+}
+
+.nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin:20px;
+  
+}
+
+.nav .nav-logo-text{
+  font-size:22px;
+  font-weight: bold;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.nav .nav-links-section{
+  list-style: none;
+  display: flex;
+  gap:20px;
+}
+
+
+.nav .lang{
+  
+  
+  
+}

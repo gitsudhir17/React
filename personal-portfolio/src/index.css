@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@font-face{
+  font-family: "logo";
+  src: url("./assets/fonts/manrope.regular.otf");
+  font-weight: 300;
+}
+
+@font-face{
+  font-family:"heroText";
+  src:url("./assets/fonts/jetbrains-mono.regular.ttf");
+  
+}
+
+@theme{
+  --font-logo:"logo";
+  --font-heroText:"heroText";
+}
+
+
+.social-links h4{
+  padding:6px 12px;
+  border:1px solid gray;
+  border-radius: 20px;
+  font:14px;
+  color:white;
+  font-weight:300;
+  font-family:"heroText"
+}
